@@ -68,6 +68,6 @@ a和b为任务的名字，仅作为标识，无其他用处。
 
 ````java
 
-pluginLoader.add(new Cron4j());
+pluginLoader.add(new Cron4jPlugin());
 
 ````
