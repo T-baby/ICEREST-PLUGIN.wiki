@@ -1,0 +1,1 @@
+QQ交流群：<a target="_blank" href="http://shang.qq.com/wpa/qunwpa?idkey=bddc6f4caca8725138a67720880240132e4b7767c20864c969ab90fda8fd06f2"><img border="0" src="http://pub.idqqimg.com/wpa/images/group.png" alt="极简er" title="极简er"></a>
