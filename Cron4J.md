@@ -6,8 +6,10 @@
 
 如果需要加载指定的配置文件，需要在构造方法中传入参数。
 
-*** 配置文件说明
+***配置文件说明***
+
 job.properties配置示例
+
 ````java
 #JobA
 a.job=test.com.icerest.plugin.quzrtz.JobA
@@ -19,7 +21,9 @@ b.cron=*/10 * * * * ?
 b.enable=false
 `````
 配置说明
-job cron enable为配置关键字
+
+job cron enable为配置关键字。
+
 a和b为任务的名字，仅作为标识，无其他用处。
 
 | 任务名字.job    | 调度任务的类全名     |
