@@ -2,7 +2,7 @@
 
 本项目是[ICEREST](https://github.com/T-baby/ICEREST)官方插件集合
 
-maven依赖
+maven依赖（还未发布）
 
 ````xml
 
