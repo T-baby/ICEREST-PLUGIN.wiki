@@ -2,6 +2,18 @@
 
 本项目是[ICEREST](https://github.com/T-baby/ICEREST)官方插件集合
 
+maven依赖
+
+````xml
+
+<dependency>
+  <groupId>com.cybermkd</groupId>
+  <artifactId>ICEREST-PLUGIN</artifactId>
+  <version>1.0.0</version>
+</dependency>
+
+````
+
 # [ICEREST](https://github.com/T-baby/ICEREST)概述
 
 ![](http://i4.piimg.com/1949/9b7b792d5b9a1261.jpg)
